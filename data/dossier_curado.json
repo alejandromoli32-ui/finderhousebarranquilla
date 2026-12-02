@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-11-30T23:57:15.382512",
-  "total_curated": 6,
+  "generated_at": "2026-12-02T08:32:58.599629",
+  "total_curated": 10,
   "property_ids": [
     "FR-193572208",
+    "FR-194568503",
+    "FR-194005534",
     "FR-194332390",
+    "FR-191375736",
     "FR-193190300",
     "FR-193846900",
     "FR-194317218",
-    "FR-193846999"
+    "FR-193846999",
+    "FR-194155321"
   ],
   "properties": [
     {
@@ -30,6 +34,44 @@
       "cost_per_m2": 21359.0
     },
     {
+      "id": "FR-194568503",
+      "title": "Apartamento en Arriendo en Riomar, Barranquilla",
+      "neighborhood": "Riomar",
+      "property_type": "Apartamento",
+      "canon": 2500000,
+      "admin_fee": 0,
+      "total_price": 2500000,
+      "area_m2": 135.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 2,
+      "stratum": 5,
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-riomar-barranquilla/194568503",
+      "whatsapp_url": "https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-194568503%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "mfvi_score": 82.5,
+      "tier": "Oro",
+      "cost_per_m2": 18519.0
+    },
+    {
+      "id": "FR-194005534",
+      "title": "Apartamento en Arriendo en Villa santos, Barranquilla",
+      "neighborhood": "Villa santos",
+      "property_type": "Apartamento",
+      "canon": 2500000,
+      "admin_fee": 0,
+      "total_price": 2500000,
+      "area_m2": 96.0,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "parking": 1,
+      "stratum": 5,
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-santos-barranquilla/194005534",
+      "whatsapp_url": "https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Villa%20santos%20%28Ref%3A%20FR-194005534%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "mfvi_score": 82.5,
+      "tier": "Oro",
+      "cost_per_m2": 26042.0
+    },
+    {
       "id": "FR-194332390",
       "title": "Apartamento en Arriendo en Riomar, Barranquilla",
       "neighborhood": "Riomar",
@@ -47,6 +89,25 @@
       "mfvi_score": 81.0,
       "tier": "Plata",
       "cost_per_m2": 18000.0
+    },
+    {
+      "id": "FR-191375736",
+      "title": "Apartamento en Arriendo en Riomar, Barranquilla",
+      "neighborhood": "Riomar",
+      "property_type": "Apartamento",
+      "canon": 2040000,
+      "admin_fee": 460000,
+      "total_price": 2500000,
+      "area_m2": 123.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 1,
+      "stratum": 4,
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-riomar-barranquilla/191375736",
+      "whatsapp_url": "https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-191375736%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "mfvi_score": 80.0,
+      "tier": "Plata",
+      "cost_per_m2": 20325.0
     },
     {
       "id": "FR-193190300",
@@ -123,6 +184,25 @@
       "mfvi_score": 75.0,
       "tier": "Plata",
       "cost_per_m2": 21875.0
+    },
+    {
+      "id": "FR-194155321",
+      "title": "Apartamento en Arriendo en Villa santos, Barranquilla",
+      "neighborhood": "Villa santos",
+      "property_type": "Apartamento",
+      "canon": 1600000,
+      "admin_fee": 600000,
+      "total_price": 2200000,
+      "area_m2": 160.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 1,
+      "stratum": 5,
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-santos-barranquilla/194155321",
+      "whatsapp_url": "https://wa.me/5732?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Villa%20santos%20%28Ref%3A%20FR-194155321%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "mfvi_score": 75.0,
+      "tier": "Plata",
+      "cost_per_m2": 13750.0
     }
   ]
 }
