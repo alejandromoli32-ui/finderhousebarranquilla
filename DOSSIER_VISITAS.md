@@ -1,6 +1,6 @@
 # Dossier de Visitas Inmediatas — Apartamentos y Casas en Arriendo
 ## Selección Curada de Inmuebles en Barranquilla Norte (Presupuesto ≤ $2.500.000 COP)
-**Fecha de Emisión**: `2026-12-06` · **Inventario Evaluado**: `131 propiedades` · **Opciones Destacadas**: `11 inmuebles`
+**Fecha de Emisión**: `2026-12-08` · **Inventario Evaluado**: `148 propiedades` · **Opciones Destacadas**: `8 inmuebles`
 
 > 📌 **Propósito de este Dossier**: Proveer al arrendatario un catálogo ejecutivo de toma de decisiones rápidas, con las mejores oportunidades habitacionales del sector Norte de Barranquilla verificadas para agendar visitas físicas esta misma semana. Cada opción incluye desglose financiero riguroso (Canon + Administración), puntuación objetiva **MFVI (0-100)**, fotos y enlace directo de WhatsApp con mensaje estructurado para respuesta inmediata.
 
@@ -10,11 +10,11 @@
 
 El segmento de arriendos residenciales en **Barranquilla Norte** por debajo del tope de **$2.500.000 COP mensual total** concentra una alta demanda. A partir del análisis cuantitativo de los inmuebles activos en portales inmobiliarios líderes, se identifican las siguientes métricas del grupo seleccionado:
 
-- **Rango de Precios Totales**: Desde **$1.700.000** hasta **$2.500.000 COP**.
-- **Promedio Total Mensual**: **$2.218.182 COP** (Canon promedio: $2.103.727 | Administración promedio: $114.455).
-- **Costo Promedio por Metro Cuadrado**: **$22.183 COP/m²**.
+- **Rango de Precios Totales**: Desde **$1.800.000** hasta **$2.500.000 COP**.
+- **Promedio Total Mensual**: **$2.250.000 COP** (Canon promedio: $2.092.625 | Administración promedio: $157.375).
+- **Costo Promedio por Metro Cuadrado**: **$21.940 COP/m²**.
 - **Cobertura Geográfica**: Riomar, Altos de Riomar, Alto Prado, El Golf, Villa Santos, Villa Country, Miramar, Paraíso, Andalucía, San Vicente.
-- **Inmuebles con Parqueadero Privado**: **11 de 11 (100%)**.
+- **Inmuebles con Parqueadero Privado**: **8 de 8 (100%)**.
 
 ### 🌟 Recomendaciones de Vía Rápida (Fast-Track Picks)
 
@@ -35,15 +35,12 @@ Matriz comparativa ordenada por el **Índice de Valor Multifactorial (MFVI)**. P
 |:---:|:---:|:---|:---:|---:|:---:|:---:|:---:|---:|---:|---:|---:|:---:|:---:|
 | #1 | `FR-193572208` | Riomar | Apto | 103.0 m² | 2 | 3 | 1 | $2.200.000 | Incluida | **$2.200.000** | $21.359 | **84.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-193572208%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
 | #2 | `FR-194568503` | Riomar | Apto | 135.0 m² | 3 | 2 | 2 | $2.500.000 | Incluida | **$2.500.000** | $18.519 | **82.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-194568503%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #3 | `FR-194005534` | Villa santos | Apto | 96.0 m² | 3 | 3 | 1 | $2.500.000 | Incluida | **$2.500.000** | $26.042 | **82.5** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Villa%20santos%20%28Ref%3A%20FR-194005534%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #4 | `FR-194332390` | Riomar | Apto | 100.0 m² | 3 | 2 | 1 | $1.346.000 | $454.000 | **$1.800.000** | $18.000 | **81.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-194332390%29%20por%20%241.800.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #5 | `FR-191375736` | Riomar | Apto | 123.0 m² | 3 | 2 | 1 | $2.040.000 | $460.000 | **$2.500.000** | $20.325 | **80.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-191375736%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #6 | `FR-193190300` | Altos del prado | Apto | 100.0 m² | 3 | 3 | 1 | $2.000.000 | Incluida | **$2.000.000** | $20.000 | **79.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-193190300%29%20por%20%242.000.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #7 | `FR-193846900` | San vicente | Apto | 90.0 m² | 3 | 2 | 1 | $2.200.000 | Incluida | **$2.200.000** | $24.444 | **79.5** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20San%20vicente%20%28Ref%3A%20FR-193846900%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #8 | `FR-194695336` | Altos del prado | Apto | 117.0 m² | 2 | 2 | 2 | $2.500.000 | Incluida | **$2.500.000** | $21.368 | **79.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-194695336%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #9 | `FR-194549996` | Villa carolina | Apto | 85.0 m² | 3 | 2 | 1 | $1.700.000 | Incluida | **$1.700.000** | $20.000 | **77.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Villa%20carolina%20%28Ref%3A%20FR-194549996%29%20por%20%241.700.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #10 | `FR-194400485` | Altos del prado | Apto | 73.0 m² | 2 | 1 | 1 | $1.955.000 | $345.000 | **$2.300.000** | $31.507 | **75.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-194400485%29%20por%20%242.300.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
-| #11 | `FR-193801536` | Riomar | Apto | 98.0 m² | 3 | 2 | 1 | $2.200.000 | Incluida | **$2.200.000** | $22.449 | **78.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-193801536%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
+| #3 | `FR-194332390` | Riomar | Apto | 100.0 m² | 3 | 2 | 1 | $1.346.000 | $454.000 | **$1.800.000** | $18.000 | **81.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-194332390%29%20por%20%241.800.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
+| #4 | `FR-191375736` | Riomar | Apto | 123.0 m² | 3 | 2 | 1 | $2.040.000 | $460.000 | **$2.500.000** | $20.325 | **80.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-191375736%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
+| #5 | `FR-193190300` | Altos del prado | Apto | 100.0 m² | 3 | 3 | 1 | $2.000.000 | Incluida | **$2.000.000** | $20.000 | **79.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-193190300%29%20por%20%242.000.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
+| #6 | `FR-193846900` | San vicente | Apto | 90.0 m² | 3 | 2 | 1 | $2.200.000 | Incluida | **$2.200.000** | $24.444 | **79.5** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20San%20vicente%20%28Ref%3A%20FR-193846900%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
+| #7 | `FR-194695336` | Altos del prado | Apto | 117.0 m² | 2 | 2 | 2 | $2.500.000 | Incluida | **$2.500.000** | $21.368 | **79.5** | [📲 WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-194695336%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
+| #8 | `FR-194400485` | Altos del prado | Apto | 73.0 m² | 2 | 1 | 1 | $1.955.000 | $345.000 | **$2.300.000** | $31.507 | **75.0** | [📲 WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-194400485%29%20por%20%242.300.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.) |
 
 ---
 
@@ -68,7 +65,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 - **Área Privada**: 103.0 m²
 - **Distribución**: 2 Habitaciones | 3 Baños | 1 Parqueadero(s)
 - **Estrato Socioeconómico**: Estrato 5
-- **Amenidades Detectadas**: Parque Infantil, Cocina Integral, Bbq, Porteria, Vigilancia
+- **Amenidades Detectadas**: Vigilancia, Cocina Integral, Parque Infantil, Bbq, Porteria
 
 #### 💡 Tesis del Curador
 > Inmueble con índice MFVI de **84.5/100** (Oro). Sobresale en el mercado de Barranquilla Norte por su extraordinaria eficiencia de costo por metro cuadrado ($21.359/m²), inmejorable ubicación premium en Riomar, distribución funcional con 2 alcobas y parqueadero privado, administración incluida en el canon mensual. Representa una oportunidad de alto valor para agendamiento prioritario dentro del presupuesto de $2.200.000 COP.
@@ -125,44 +122,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 
 ---
 
-### Inmueble #3 — Apartamento en Arriendo en Villa santos, Barranquilla
-**Referencia**: `FR-194005534` · **Portal**: `Finca Raiz` · **Calificación**: 🌟 Selección Oro (Excelente Relación Valor)
-
-![Foto Principal FR-194005534](https://cdn2.infocasas.com.uy/repo/img/6a5e3345ba833_infocdn__gr1178731520240717015823jpg.jpg)
-
-#### 💰 Desglose Financiero
-- **Canon de Arrendamiento**: $2.500.000 COP
-- **Valor de Administración**: Incluida ($0) COP
-- **COSTO TOTAL MENSUAL**: **$2.500.000 COP** *(Presupuesto verificado ≤ $2.500.000)*
-- **Eficiencia por Área**: **$26.042 / m²**
-
-#### 📐 Especificaciones Físicas y Distribución
-- **Ubicación**: Villa santos (Zona Noroccidente), Calle 100 # 49c - 137
-- **Tipo de Inmueble**: Apartamento
-- **Área Privada**: 96.0 m²
-- **Distribución**: 3 Habitaciones | 3 Baños | 1 Parqueadero(s)
-- **Estrato Socioeconómico**: Estrato 5
-- **Amenidades Detectadas**: Salon Social, Cocina Integral, Balcon, Bbq, Vigilancia
-
-#### 💡 Tesis del Curador
-> Inmueble con índice MFVI de **82.5/100** (Oro). Sobresale en el mercado de Barranquilla Norte por su extraordinaria eficiencia de costo por metro cuadrado ($26.042/m²), excelente entorno residencial moderno en Villa santos, amplia distribución familiar (96.0m² con 3 alcobas), administración incluida en el canon mensual. Representa una oportunidad de alto valor para agendamiento prioritario dentro del presupuesto de $2.500.000 COP.
-
-#### 🔍 Puntos Críticos a Verificar en la Visita Física
-- **Presión hidráulica y suministro**: Abrir duchas y lavamanos simultáneamente para verificar caudal y corroborar funcionamiento de motobombas o tanques de reserva del edificio.
-- **Orientación solar y ventilación cruzada**: Validar si el apartamento queda del lado sombra en las tardes caribeñas (minimiza sustancialmente el consumo de aire acondicionado).
-- **Suplencia eléctrica**: Consultar en portería/administración si la planta eléctrica del edificio cubre únicamente áreas comunes o tiene transferencia a puntos esenciales del apartamento (luces/nevera).
-- **Parqueadero privado**: Probar maniobra de estacionamiento en el slot asignado y confirmar si es cubierto o descubierto.
-- **Estado de carpintería y closets**: Revisar bisagras, humedad en clósets y estado general de muebles de cocina integral.
-
-#### 📲 Contacto Directo y Agendamiento
-- **Inmobiliaria / Asesor**: FINDEN S.A.S
-- **Teléfono de Contacto**: `+5730`
-- **Iniciar Chat de WhatsApp Inmediato**: [👉 Clic aquí para coordinar visita en WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Villa%20santos%20%28Ref%3A%20FR-194005534%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.)
-- **Publicación Oficial**: [Ver anuncio original en Finca Raiz ↗](https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-santos-barranquilla/194005534)
-
----
-
-### Inmueble #4 — Apartamento en Arriendo en Riomar, Barranquilla
+### Inmueble #3 — Apartamento en Arriendo en Riomar, Barranquilla
 **Referencia**: `FR-194332390` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
 
 ![Foto Principal FR-194332390](https://cdn2.infocasas.com.uy/repo/img/6abc0947c1a40_infocdn__32510-1-1790706888jpg.jpg)
@@ -199,7 +159,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 
 ---
 
-### Inmueble #5 — Apartamento en Arriendo en Riomar, Barranquilla
+### Inmueble #4 — Apartamento en Arriendo en Riomar, Barranquilla
 **Referencia**: `FR-191375736` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
 
 ![Foto Principal FR-191375736](https://cdn2.infocasas.com.uy/repo/img/6ab44c50e3565_infocdn__28586-0-82761486jpg.jpg)
@@ -236,7 +196,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 
 ---
 
-### Inmueble #6 — Apartamento en Arriendo en Altos del prado, Barranquilla
+### Inmueble #5 — Apartamento en Arriendo en Altos del prado, Barranquilla
 **Referencia**: `FR-193190300` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
 
 ![Foto Principal FR-193190300](https://cdn2.infocasas.com.uy/repo/img/693af72997f78_infocdn__xcmimncced0dzhtqk3gmcjgfau5tnr3cujpuokvrjpg.jpg)
@@ -273,7 +233,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 
 ---
 
-### Inmueble #7 — Apartamento en Arriendo en San vicente
+### Inmueble #6 — Apartamento en Arriendo en San vicente
 **Referencia**: `FR-193846900` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
 
 ![Foto Principal FR-193846900](https://cdn2.infocasas.com.uy/repo/img/6a23402708609_infocdn__3wxu6wagkihgk1zvfdklnoxnhlxnn0nqyyydssiyjpg.jpg)
@@ -290,7 +250,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 - **Área Privada**: 90.0 m²
 - **Distribución**: 3 Habitaciones | 2 Baños | 1 Parqueadero(s)
 - **Estrato Socioeconómico**: Estrato 5
-- **Amenidades Detectadas**: Vigilancia, Salon Social, Piscina
+- **Amenidades Detectadas**: Vigilancia, Piscina, Salon Social
 
 #### 💡 Tesis del Curador
 > Inmueble con índice MFVI de **79.5/100** (Plata). Sobresale en el mercado de Barranquilla Norte por su extraordinaria eficiencia de costo por metro cuadrado ($24.444/m²), gran sector residencial consolidado en San vicente, amplia distribución familiar (90.0m² con 3 alcobas), administración incluida en el canon mensual. Representa una oportunidad de alto valor para agendamiento prioritario dentro del presupuesto de $2.200.000 COP.
@@ -310,7 +270,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 
 ---
 
-### Inmueble #8 — Apartamento en Arriendo en Altos del prado, Barranquilla
+### Inmueble #7 — Apartamento en Arriendo en Altos del prado, Barranquilla
 **Referencia**: `FR-194695336` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
 
 ![Foto Principal FR-194695336](https://cdn2.infocasas.com.uy/repo/img/6b104a05188c1_infocdn__7mdzxpyn77hbg0qefcii2a6arvg3cqiphezqxkkfjpg.jpg)
@@ -347,44 +307,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 
 ---
 
-### Inmueble #9 — Apartamento en Arriendo en Villa carolina, Barranquilla
-**Referencia**: `FR-194549996` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
-
-![Foto Principal FR-194549996](https://cdn2.infocasas.com.uy/repo/img/6af6038cc759c_infocdn__2gdphkud9teshxok4h9skftwton3g2riynajknw7jpg.jpg)
-
-#### 💰 Desglose Financiero
-- **Canon de Arrendamiento**: $1.700.000 COP
-- **Valor de Administración**: Incluida ($0) COP
-- **COSTO TOTAL MENSUAL**: **$1.700.000 COP** *(Presupuesto verificado ≤ $2.500.000)*
-- **Eficiencia por Área**: **$20.000 / m²**
-
-#### 📐 Especificaciones Físicas y Distribución
-- **Ubicación**: Villa carolina (Zona Noroccidente), Palmeras de Andalucia, Carrera 73, Riomar, Barranquilla, Atlántico, Colombia
-- **Tipo de Inmueble**: Apartamento
-- **Área Privada**: 85.0 m²
-- **Distribución**: 3 Habitaciones | 2 Baños | 1 Parqueadero(s)
-- **Estrato Socioeconómico**: Estrato 4
-- **Amenidades Detectadas**: Piscina, Cocina Integral, Balcon, Bbq, Vigilancia
-
-#### 💡 Tesis del Curador
-> Inmueble con índice MFVI de **77.5/100** (Plata). Sobresale en el mercado de Barranquilla Norte por su extraordinaria eficiencia de costo por metro cuadrado ($20.000/m²), gran sector residencial consolidado en Villa carolina, amplia distribución familiar (85.0m² con 3 alcobas), administración incluida en el canon mensual. Representa una oportunidad de alto valor para agendamiento prioritario dentro del presupuesto de $1.700.000 COP.
-
-#### 🔍 Puntos Críticos a Verificar en la Visita Física
-- **Presión hidráulica y suministro**: Abrir duchas y lavamanos simultáneamente para verificar caudal y corroborar funcionamiento de motobombas o tanques de reserva del edificio.
-- **Orientación solar y ventilación cruzada**: Validar si el apartamento queda del lado sombra en las tardes caribeñas (minimiza sustancialmente el consumo de aire acondicionado).
-- **Suplencia eléctrica**: Consultar en portería/administración si la planta eléctrica del edificio cubre únicamente áreas comunes o tiene transferencia a puntos esenciales del apartamento (luces/nevera).
-- **Parqueadero privado**: Probar maniobra de estacionamiento en el slot asignado y confirmar si es cubierto o descubierto.
-- **Estado de carpintería y closets**: Revisar bisagras, humedad en clósets y estado general de muebles de cocina integral.
-
-#### 📲 Contacto Directo y Agendamiento
-- **Inmobiliaria / Asesor**: Agencia Linesco / CASARRIENDOS S.A.S.
-- **Teléfono de Contacto**: `+5731`
-- **Iniciar Chat de WhatsApp Inmediato**: [👉 Clic aquí para coordinar visita en WhatsApp](https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Villa%20carolina%20%28Ref%3A%20FR-194549996%29%20por%20%241.700.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.)
-- **Publicación Oficial**: [Ver anuncio original en Finca Raiz ↗](https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-carolina-barranquilla/194549996)
-
----
-
-### Inmueble #10 — Apartamento en Arriendo en Altos del prado, Barranquilla
+### Inmueble #8 — Apartamento en Arriendo en Altos del prado, Barranquilla
 **Referencia**: `FR-194400485` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
 
 ![Foto Principal FR-194400485](https://cdn2.infocasas.com.uy/repo/img/6acfb71937404_infocdn__32303-1-1791995146jpg.jpg)
@@ -401,7 +324,7 @@ A continuación se desglosa la información integral de cada una de las propieda
 - **Área Privada**: 73.0 m²
 - **Distribución**: 2 Habitaciones | 1 Baños | 1 Parqueadero(s)
 - **Estrato Socioeconómico**: Estrato 4
-- **Amenidades Detectadas**: Porteria, Cocina Integral, Balcon, Ascensor
+- **Amenidades Detectadas**: Porteria, Ascensor, Balcon, Cocina Integral
 
 #### 💡 Tesis del Curador
 > Inmueble con índice MFVI de **75.0/100** (Plata). Sobresale en el mercado de Barranquilla Norte por su muy competitivo valor por metro cuadrado ($31.507/m²), gran sector residencial consolidado en Altos del prado, distribución funcional con 2 alcobas y parqueadero privado, cuota de administración moderada ($345.000). Representa una oportunidad de alto valor para agendamiento prioritario dentro del presupuesto de $2.300.000 COP.
@@ -417,42 +340,6 @@ A continuación se desglosa la información integral de cada una de las propieda
 - **Teléfono de Contacto**: `+5730`
 - **Iniciar Chat de WhatsApp Inmediato**: [👉 Clic aquí para coordinar visita en WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-194400485%29%20por%20%242.300.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.)
 - **Publicación Oficial**: [Ver anuncio original en Finca Raiz ↗](https://www.fincaraiz.com.co/apartamento-en-arriendo-en-altos-del-prado-barranquilla/194400485)
-
----
-
-### Inmueble #11 — Apartamento en Arriendo en Riomar, Barranquilla
-**Referencia**: `FR-193801536` · **Portal**: `Finca Raiz` · **Calificación**: ✨ Selección Plata (Opción Sólida Aprobada)
-
-![Foto Principal FR-193801536](https://cdn2.infocasas.com.uy/repo/img/6a161998d5d2b_infocdn__2730-1-1779830043-1jpg.jpg)
-
-#### 💰 Desglose Financiero
-- **Canon de Arrendamiento**: $2.200.000 COP
-- **Valor de Administración**: Incluida ($0) COP
-- **COSTO TOTAL MENSUAL**: **$2.200.000 COP** *(Presupuesto verificado ≤ $2.500.000)*
-- **Eficiencia por Área**: **$22.449 / m²**
-
-#### 📐 Especificaciones Físicas y Distribución
-- **Ubicación**: Riomar (Zona Noroccidente), Calle 94 #59b -31
-- **Tipo de Inmueble**: Apartamento
-- **Área Privada**: 98.0 m²
-- **Distribución**: 3 Habitaciones | 2 Baños | 1 Parqueadero(s)
-- **Estrato Socioeconómico**: Estrato 5
-
-#### 💡 Tesis del Curador
-> Inmueble con índice MFVI de **78.0/100** (Plata). Sobresale en el mercado de Barranquilla Norte por su extraordinaria eficiencia de costo por metro cuadrado ($22.449/m²), inmejorable ubicación premium en Riomar, amplia distribución familiar (98.0m² con 3 alcobas), administración incluida en el canon mensual. Representa una oportunidad de alto valor para agendamiento prioritario dentro del presupuesto de $2.200.000 COP.
-
-#### 🔍 Puntos Críticos a Verificar en la Visita Física
-- **Presión hidráulica y suministro**: Abrir duchas y lavamanos simultáneamente para verificar caudal y corroborar funcionamiento de motobombas o tanques de reserva del edificio.
-- **Orientación solar y ventilación cruzada**: Validar si el apartamento queda del lado sombra en las tardes caribeñas (minimiza sustancialmente el consumo de aire acondicionado).
-- **Suplencia eléctrica**: Consultar en portería/administración si la planta eléctrica del edificio cubre únicamente áreas comunes o tiene transferencia a puntos esenciales del apartamento (luces/nevera).
-- **Parqueadero privado**: Probar maniobra de estacionamiento en el slot asignado y confirmar si es cubierto o descubierto.
-- **Estado de carpintería y closets**: Revisar bisagras, humedad en clósets y estado general de muebles de cocina integral.
-
-#### 📲 Contacto Directo y Agendamiento
-- **Inmobiliaria / Asesor**: Inmobiliaria y Constructora Segebre
-- **Teléfono de Contacto**: `+5730`
-- **Iniciar Chat de WhatsApp Inmediato**: [👉 Clic aquí para coordinar visita en WhatsApp](https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-193801536%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.)
-- **Publicación Oficial**: [Ver anuncio original en Finca Raiz ↗](https://www.fincaraiz.com.co/apartamento-en-arriendo-en-riomar-barranquilla/193801536)
 
 ---
 
