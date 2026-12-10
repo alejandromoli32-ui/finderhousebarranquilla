@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T22:15:22.332310",
-  "total_curated": 9,
+  "generated_at": "2026-12-10T01:21:12.073812",
+  "total_curated": 10,
   "property_ids": [
     "FR-193572208",
     "FR-194568503",
@@ -10,7 +10,8 @@
     "FR-193190300",
     "FR-193846900",
     "FR-194695336",
-    "FR-194400485"
+    "FR-194400485",
+    "FR-193801536"
   ],
   "properties": [
     {
@@ -183,6 +184,25 @@
       "mfvi_score": 75.0,
       "tier": "Plata",
       "cost_per_m2": 31507.0
+    },
+    {
+      "id": "FR-193801536",
+      "title": "Apartamento en Arriendo en Riomar, Barranquilla",
+      "neighborhood": "Riomar",
+      "property_type": "Apartamento",
+      "canon": 2200000,
+      "admin_fee": 0,
+      "total_price": 2200000,
+      "area_m2": 98.0,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "parking": 1,
+      "stratum": 5,
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-riomar-barranquilla/193801536",
+      "whatsapp_url": "https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-193801536%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "mfvi_score": 78.0,
+      "tier": "Plata",
+      "cost_per_m2": 22449.0
     }
   ]
 }
