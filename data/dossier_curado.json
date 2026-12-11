@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-10T01:21:12.073812",
-  "total_curated": 10,
+  "generated_at": "2026-12-11T04:13:17.932922",
+  "total_curated": 9,
   "property_ids": [
     "FR-193572208",
     "FR-194568503",
     "FR-194005534",
     "FR-194332390",
-    "FR-191375736",
+    "FR-194407927",
     "FR-193190300",
     "FR-193846900",
-    "FR-194695336",
-    "FR-194400485",
-    "FR-193801536"
+    "FR-193999462",
+    "FR-194400485"
   ],
   "properties": [
     {
@@ -91,23 +90,23 @@
       "cost_per_m2": 18000.0
     },
     {
-      "id": "FR-191375736",
-      "title": "Apartamento en Arriendo en Riomar, Barranquilla",
-      "neighborhood": "Riomar",
+      "id": "FR-194407927",
+      "title": "Apartamento en Arriendo en Altos de riomar, Barranquilla",
+      "neighborhood": "Altos de riomar",
       "property_type": "Apartamento",
-      "canon": 2040000,
-      "admin_fee": 460000,
-      "total_price": 2500000,
-      "area_m2": 123.0,
+      "canon": 2200000,
+      "admin_fee": 0,
+      "total_price": 2200000,
+      "area_m2": 120.0,
       "bedrooms": 3,
       "bathrooms": 2,
       "parking": 1,
-      "stratum": 4,
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-riomar-barranquilla/191375736",
-      "whatsapp_url": "https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-191375736%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
-      "mfvi_score": 80.0,
+      "stratum": 5,
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-altos-de-riomar-barranquilla/194407927",
+      "whatsapp_url": "https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20de%20riomar%20%28Ref%3A%20FR-194407927%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "mfvi_score": 81.0,
       "tier": "Plata",
-      "cost_per_m2": 20325.0
+      "cost_per_m2": 18333.0
     },
     {
       "id": "FR-193190300",
@@ -148,23 +147,23 @@
       "cost_per_m2": 24444.0
     },
     {
-      "id": "FR-194695336",
-      "title": "Apartamento en Arriendo en Altos del prado, Barranquilla",
-      "neighborhood": "Altos del prado",
+      "id": "FR-193999462",
+      "title": "Apartamento en Arriendo en El golf, Barranquilla",
+      "neighborhood": "El golf",
       "property_type": "Apartamento",
-      "canon": 2500000,
-      "admin_fee": 0,
-      "total_price": 2500000,
-      "area_m2": 117.0,
+      "canon": 1750000,
+      "admin_fee": 457000,
+      "total_price": 2207000,
+      "area_m2": 95.0,
       "bedrooms": 2,
       "bathrooms": 2,
-      "parking": 2,
+      "parking": 1,
       "stratum": 6,
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-altos-del-prado-barranquilla/194695336",
-      "whatsapp_url": "https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Altos%20del%20prado%20%28Ref%3A%20FR-194695336%29%20por%20%242.500.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-golf-barranquilla/193999462",
+      "whatsapp_url": "https://wa.me/5731?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20El%20golf%20%28Ref%3A%20FR-193999462%29%20por%20%242.207.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
       "mfvi_score": 79.5,
       "tier": "Plata",
-      "cost_per_m2": 21368.0
+      "cost_per_m2": 23232.0
     },
     {
       "id": "FR-194400485",
@@ -184,25 +183,6 @@
       "mfvi_score": 75.0,
       "tier": "Plata",
       "cost_per_m2": 31507.0
-    },
-    {
-      "id": "FR-193801536",
-      "title": "Apartamento en Arriendo en Riomar, Barranquilla",
-      "neighborhood": "Riomar",
-      "property_type": "Apartamento",
-      "canon": 2200000,
-      "admin_fee": 0,
-      "total_price": 2200000,
-      "area_m2": 98.0,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "parking": 1,
-      "stratum": 5,
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-riomar-barranquilla/193801536",
-      "whatsapp_url": "https://wa.me/5730?text=Hola%2C%20cordial%20saludo.%20Vi%20la%20publicaci%C3%B3n%20del%20apartamento%20en%20Riomar%20%28Ref%3A%20FR-193801536%29%20por%20%242.200.000%20COP%20mensual%20con%20administraci%C3%B3n%20incluida.%20Tengo%20inter%C3%A9s%20serio%20en%20agendar%20una%20visita%20f%C3%ADsica%20esta%20semana.%20%C2%BFQu%C3%A9%20d%C3%ADas%20y%20horarios%20tienen%20disponibles%20para%20coordinar%3F%20Muchas%20gracias.",
-      "mfvi_score": 78.0,
-      "tier": "Plata",
-      "cost_per_m2": 22449.0
     }
   ]
 }
